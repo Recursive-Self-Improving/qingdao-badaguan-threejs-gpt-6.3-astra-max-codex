@@ -29,6 +29,10 @@ npm run dev -- --host 127.0.0.1
 - `npm test` 檢查沿牆移動、旋轉建築的碰撞以及海岸邊界。
 - 產生單檔版後，`npm run verify` 使用 Playwright 的 Chromium 測試離線版的桌面及觸控操作。若本機尚無對應的 Chromium，可先執行 `npx playwright install chromium`。共用開發主機的瀏覽器啟動方式見 `AGENTS.md`。
 
+## 部署至 GitHub Pages
+
+在儲存庫的 **Settings → Pages → Build and deployment → Source** 選擇 **GitHub Actions**。之後每次推送至 `master` 都會自動建置並發佈網站。若要立即部署，前往 **Actions → Deploy to GitHub Pages → Run workflow**，選擇 `master` 執行。
+
 ## 場景參考與素材
 
 花石樓的石牆、圓塔、拱窗及頂部雉堞參考[青島市文物局的建築群照片](https://www.qingdao.gov.cn/lslm/zt/whyc/wwzl/202111/t20211129_3882608.shtml)。公主樓的立面和斜屋頂參考[青島新聞網的實景照片](https://news.qingdaonews.com/qingdao/2022-01/07/content_23039612.htm)。居庸關路的秋楓與花石樓臨海的環境參考[青島旅痕](https://news.qingdaonews.com/zonghe/2024-10/05/content_23609963.htm)。建築與植被以程式生成，縮圖取自本專案的 3D 場景。
